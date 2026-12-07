@@ -1,6 +1,6 @@
-# Announce
+# Message app
 
-A scrolling announcement for a 52×16 AWTRIX NG clock: a fixed Icon on the left and a Message that scrolls past it a set number of times.
+A scrolling message for a 52×16 AWTRIX NG clock: a fixed Icon on the left and a Message that scrolls past it a set number of times.
 
 ## Layout
 
@@ -22,7 +22,7 @@ The color behind the Message and Icon, everywhere nothing else is drawn.
 ## Message and timing
 
 **Message**:
-The text being announced, as entered by the user.
+The text that scrolls through the Text Area, as entered by the user. The app has the same name; call that "the app" or "the Message app".
 _Avoid_: text (alone), announcement, notification
 
 **Run-through**:

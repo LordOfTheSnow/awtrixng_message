@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Installs (or replaces) announce.be on the AWTRIX NG device and reports script errors.
+# Installs (or replaces) message.be on the AWTRIX NG device and reports script errors.
 #
 # Settings come from environment variables, or from a .env file next to this
 # script (see .env.example; .env is not committed):
 #   AWTRIX_HOST  device hostname or IP (required), e.g. 192.168.1.50
-#   APP_NAME     install name on the device (default: Announce)
+#   APP_NAME     install name on the device (default: Message)
 #   AWTRIX_AUTH  user:pass, only if the device has HTTP auth enabled
 #
 # Usage: ./upload.sh
@@ -20,13 +20,13 @@ if [[ -f "$DIR/.env" ]]; then
 fi
 
 HOST="${AWTRIX_HOST:?Set AWTRIX_HOST to the device hostname or IP (in the environment or in .env)}"
-NAME="${APP_NAME:-Announce}"
+NAME="${APP_NAME:-Message}"
 AUTH=()
 [[ -n "${AWTRIX_AUTH:-}" ]] && AUTH=(-u "$AWTRIX_AUTH")
 
 resp="$(curl -sS --fail-with-body "${AUTH[@]}" -X PUT \
   -H 'Content-Type: text/plain' \
-  --data-binary @"$DIR/announce.be" \
+  --data-binary @"$DIR/message.be" \
   "http://$HOST/api/v1/apps/script/$NAME")"
 
 python3 -c '

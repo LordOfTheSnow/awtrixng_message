@@ -8,21 +8,21 @@ Versions follow [Semantic Versioning](https://semver.org): `MAJOR.MINOR.PATCH`.
 
 The version lives in two places, which must match:
 
-1. The `# @version` line at the top of [announce.be](../announce.be).
+1. The `# @version` line at the top of [message.be](../message.be).
 2. The Git tag `vX.Y.Z` and the GitHub release of the same name.
 
 ## Steps
 
 1. Move the entries under `## [Unreleased]` in [CHANGELOG.md](../CHANGELOG.md) into a new
    `## [X.Y.Z]` section, and add its compare link at the bottom.
-2. Set `# @version X.Y.Z` in `announce.be`.
+2. Set `# @version X.Y.Z` in `message.be`.
 3. Commit: `git commit -am "Release X.Y.Z"`.
 4. Tag and push: `git tag vX.Y.Z && git push && git push origin vX.Y.Z`.
 5. Create the GitHub release with that version's changelog section as notes:
 
    ```sh
    awk '/^## \[X.Y.Z\]/{f=1;next} /^## \[/{f=0} /^\[/{f=0} f' CHANGELOG.md > /tmp/notes.md
-   gh release create vX.Y.Z --title "X.Y.Z" --notes-file /tmp/notes.md announce.be
+   gh release create vX.Y.Z --title "X.Y.Z" --notes-file /tmp/notes.md message.be
    ```
 
-6. Update the script on the AWTRIX Hub with the new `announce.be`.
+6. Update the script on the AWTRIX Hub with the new `message.be`.

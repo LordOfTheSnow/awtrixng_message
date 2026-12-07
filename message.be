@@ -1,15 +1,15 @@
-# @name    Announce
-# @desc    Scrolling announcement with a fixed Icon on the left, gradient and rainbow colors.
+# @name    Message
+# @desc    Scrolling message with a fixed Icon on the left, gradient and rainbow colors.
 # @author  LordOfTheSnow
-# @version 0.1.0
+# @version 1.0.0
 # @display 52x16
-# @icons   alarm-3
+# @icons   info01-16x16
 # @config  message      text   "Message"          default="Attention please! This is an announcement." help="The text that scrolls past. Empty = the app skips its turn"
 # @config  repeats      number "Repeats"          default=2 min=1 max=20 help="Minimum number of Run-throughs per turn. The turn also lasts at least the clock's app time"
 # @config  scroll_speed slider "Scroll speed"     default=50 min=1 max=100
 # @config  font_name    select "Font"             default=matrix-chunky8 options=small,large,matrix-chunky6,matrix-chunky6x,matrix-light6,matrix-light6x,matrix-chunky8,matrix-chunky8x,matrix-chunky8x6,matrix-light8,matrix-light8x,matrix-light8x6
 # @config  upper        bool   "Uppercase"        default=false help="Show the Message in capitals"
-# @config  icon_name    text   "Icon"             default=alarm-3 maxlen=32 group="Icon" help="Name of an installed 16x16 icon. Empty = no Icon, the Message uses the full width"
+# @config  icon_name    text   "Icon"             default=info01-16x16 maxlen=32 group="Icon" help="Name of an installed 16x16 icon. Empty = no Icon, the Message uses the full width"
 # @config  divider      bool   "Divider line"     default=false group="Icon" help="Vertical line between the Icon and the Message"
 # @config  divider_c    color  "Divider color"    default=#404040 group="Icon"
 # @config  mode         select "Color mode"       default=Single options=Single,StaticGradient,RunningGradient,Rainbow group="Colors"
@@ -25,7 +25,7 @@ import string
 # Width of the Icon slot; the Divider sits in the column right after it.
 var ICON_W = 16
 
-class Announce
+class Message
   # settings
   var msg, repeats, pxps, fnt, base_y, icon_name, divider, divider_c
   var mode, color, palette, flow, bg
@@ -45,7 +45,7 @@ class Announce
     self.pxps = 5.0 + s * 0.4                      # pixels per second, 5.4 .. 45
     self.fnt = store.get("font_name", "matrix-chunky8")
     self.base_y = self.baseline(self.fnt)
-    self.icon_name = str(store.get("icon_name", "alarm-3"))
+    self.icon_name = str(store.get("icon_name", "info01-16x16"))
     self.divider = store.get("divider", false)
     self.divider_c = store.get("divider_c", 0x404040)
     self.mode = store.get("mode", "Single")
@@ -152,4 +152,4 @@ class Announce
   end
 end
 
-return Announce()
+return Message()
