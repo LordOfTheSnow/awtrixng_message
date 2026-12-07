@@ -1,5 +1,7 @@
 # Publishing on the AWTRIX Hub
 
+Published at <https://awtrix.de/script/472P5v7fhZUZ>.
+
 The fields of the "Share a script" form on awtrix.de, with the content to enter.
 
 ## 1. What it does
@@ -58,7 +60,7 @@ Source code, changelog and issues: [GitHub](https://github.com/LordOfTheSnow/awt
 **Topic**
 
 ```
-Notifications
+Animations
 ```
 
 ## 3. Code

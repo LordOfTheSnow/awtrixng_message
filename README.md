@@ -42,6 +42,8 @@ On the device's web interface, open the **Apps** tab and click the gear icon nex
 
 ## Install
 
+**From the AWTRIX Hub**: get [Message](https://awtrix.de/script/472P5v7fhZUZ) there. This is the easiest way.
+
 **From this repo**, with the upload script (needs `bash`, `curl` and `python3`):
 
 ```sh
