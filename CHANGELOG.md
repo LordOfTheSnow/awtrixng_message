@@ -22,5 +22,5 @@ and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 - The app skips its turn when the Message is empty.
 - `upload.sh` to install the script over the clock's HTTP API.
 
-[Unreleased]: https://github.com/LordOfTheSnow/awtrixng-message/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/LordOfTheSnow/awtrixng-message/releases/tag/v1.0.0
+[Unreleased]: https://github.com/LordOfTheSnow/awtrixng_message/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/LordOfTheSnow/awtrixng_message/releases/tag/v1.0.0

@@ -50,7 +50,7 @@ Open the **Apps** tab and click the gear icon next to the app.
 - Color speed for RunningGradient and Rainbow
 - Background color
 
-Source code, changelog and issues: [GitHub](https://github.com/LordOfTheSnow/awtrixng-message)
+Source code, changelog and issues: [GitHub](https://github.com/LordOfTheSnow/awtrixng_message)
 ```
 
 ## 2. Where it runs
